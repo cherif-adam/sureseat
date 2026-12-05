@@ -1,0 +1,8 @@
+{
+  "SUPABASE_URL": "https://YOUR-PROJECT-REF.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_YOUR_KEY",
+  "DEMO_EMAIL": "demo-visitor@example.com",
+  "DEMO_PASSWORD": "set by tool/create_demo_accounts.dart",
+  "REVIEW_EMAIL": "play-review@example.com",
+  "REVIEW_PASSWORD": "set by tool/create_review_account.dart (Play reviewers' account, never printed)"
+}

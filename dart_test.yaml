@@ -1,0 +1,4 @@
+tags:
+  # Pixel comparisons made on Windows (test/design/goldens/); font
+  # rendering differs on Linux, so CI excludes them.
+  golden:

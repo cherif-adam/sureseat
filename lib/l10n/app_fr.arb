@@ -1,0 +1,714 @@
+{
+  "@@locale": "fr",
+  "appName": "SureSeat",
+  "findRide": "Trouver un trajet",
+  "offerRide": "Proposer un trajet",
+  "departure": "Départ",
+  "selectDeparture": "Sélectionnez votre départ",
+  "arrival": "Arrivée",
+  "selectArrival": "Sélectionnez votre destination",
+  "phoneNumber": "Numéro de téléphone",
+  "phoneHint": "Ex: 22 123 456",
+  "departureTime": "Heure de départ",
+  "timeHint": "Ex: 14:00",
+  "price": "Prix",
+  "priceHint": "Ex: 10",
+  "dailyRide": "Trajet quotidien",
+  "dailyRideDesc": "Ce trajet se répète chaque jour",
+  "uniqueRide": "Trajet unique",
+  "description": "Description (optionnel)",
+  "descriptionHint": "Décrivez votre trajet...",
+  "publishRide": "Publier le trajet",
+  "offerRideTitle": "Proposer un trajet",
+  "offerRideSubtitle": "Partagez votre trajet avec d'autres voyageurs",
+  "stepRoute": "Itinéraire",
+  "stepDetails": "Détails",
+  "stepPublish": "Publier",
+  "validationRequired": "Champ requis",
+  "validationPhone": "Le numéro de téléphone est requis et doit contenir 8 chiffres.",
+  "validationTime": "Veuillez choisir une heure",
+  "gotIt": "Compris",
+  "successTitle": "Trajet proposé !",
+  "successMessage": "Votre trajet de {depart} à {arrivee} a été publié avec succès.",
+  "@successMessage": {
+    "placeholders": {
+      "depart": {
+        "type": "String"
+      },
+      "arrivee": {
+        "type": "String"
+      }
+    }
+  },
+  "filterOptions": "Options de filtrage",
+  "time": "Heure",
+  "all": "Tous",
+  "morning": "Matin",
+  "afternoon": "Après-midi",
+  "evening": "Soirée",
+  "applyFilters": "Appliquer les filtres",
+  "departureCity": "Ville de départ",
+  "arrivalCity": "Ville d'arrivée",
+  "filters": "Filtres",
+  "availableRides": "Trajets disponibles",
+  "results": "{count, plural, =0{Aucun résultat} =1{1 résultat} other{{count} résultats}}",
+  "@results": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "personalInfo": "Informations personnelles",
+  "personalInfoDesc": "Consultez et modifiez vos infos",
+  "history": "Historique",
+  "historyDesc": "Consultez vos trajets passés",
+  "messages": "Messages",
+  "signOut": "Se déconnecter",
+  "errorNetwork": "Pas de connexion internet. Vérifiez votre réseau, puis réessayez.",
+  "errorSessionExpired": "Votre session a expiré. Reconnectez-vous.",
+  "errorPermission": "Vous n'avez pas l'autorisation de faire cela.",
+  "errorNotFound": "Introuvable : cet élément a peut-être été supprimé.",
+  "errorDuplicate": "Cela existe déjà.",
+  "errorValidation": "Certaines informations ne sont pas valides. Vérifiez-les, puis réessayez.",
+  "errorRateLimited": "Trop de tentatives. Patientez un moment, puis réessayez.",
+  "errorUnknown": "Une erreur est survenue. Réessayez.",
+  "errorUnavailable": "Ce trajet est complet ou n'est plus disponible.",
+  "errorConflict": "Cette demande a changé entre-temps. Actualisez, puis réessayez.",
+  "errorInvalidCredentials": "E-mail ou mot de passe incorrect.",
+  "errorEmailTaken": "Un compte existe déjà avec cet e-mail.",
+  "errorBookingDuplicate": "Vous avez déjà une demande en cours pour ce trajet.",
+  "stateOfflineTitle": "Vous êtes hors ligne",
+  "stateErrorTitle": "Chargement impossible",
+  "stateSessionTitle": "Session expirée",
+  "stateRetry": "Réessayer",
+  "stateSignInAgain": "Se reconnecter",
+  "stateLoading": "Chargement…",
+  "dailyBadge": "Quotidien",
+  "bookAction": "Réserver",
+  "seatsLeft": "{count, plural, =0{Complet} =1{1 place} other{{count} places}}",
+  "@seatsLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "routeFromTo": "de {from} à {to}",
+  "@routeFromTo": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "noMessagesYet": "Aucun message",
+  "youPrefix": "Vous : {message}",
+  "@youPrefix": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "statusPending": "En attente",
+  "statusAccepted": "Accepté",
+  "statusRejected": "Refusé",
+  "statusCancelled": "Annulé",
+  "statusExpired": "Expiré",
+  "statusCompleted": "Trajet effectué",
+  "statusNoBooking": "Pas de réservation",
+  "rolePassenger": "Passager",
+  "roleDriver": "Conducteur",
+  "today": "Aujourd'hui",
+  "tomorrow": "Demain",
+  "yesterday": "Hier",
+  "priceAmount": "{amount} DT",
+  "@priceAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "inboxEmptyTitle": "Aucune conversation",
+  "inboxEmptyBody": "Écrivez à un conducteur depuis un trajet pour lui poser une question.",
+  "rideMessagesEmptyTitle": "Aucun message pour ce trajet",
+  "rideMessagesEmptyBody": "Les passagers peuvent vous écrire depuis votre annonce.",
+  "mapPickTitle": "Choisir une position",
+  "mapPickHint": "Appuyez sur la carte pour déplacer le marqueur.",
+  "mapPickConfirm": "Confirmer cette position",
+  "chatPrivateTitle": "Conversation privée",
+  "chatPrivateDriver": "Écrivez à {name}. Vous seuls verrez ces messages.",
+  "@chatPrivateDriver": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatPrivatePassenger": "Posez votre question à {name}. Vous seuls verrez ces messages.",
+  "@chatPrivatePassenger": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatInputHint": "Écrire un message…",
+  "profileUpdated": "Profil mis à jour",
+  "editProfileSubtitle": "Modifiez vos informations personnelles",
+  "fullNameLabel": "Nom complet",
+  "fullNameHint": "Prénom Nom",
+  "nameRequired": "Le nom est requis",
+  "minChars": "{count, plural, =1{Minimum 1 caractère} other{Minimum {count} caractères}}",
+  "@minChars": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "saveChanges": "Enregistrer les modifications",
+  "cancel": "Annuler",
+  "loginTitle": "Bon retour !",
+  "loginSubtitle": "Connectez-vous à votre compte",
+  "emailLabel": "Adresse e-mail",
+  "emailHint": "vous@exemple.com",
+  "emailRequired": "Veuillez saisir votre e-mail",
+  "emailInvalid": "E-mail invalide",
+  "passwordLabel": "Mot de passe",
+  "passwordRequired": "Veuillez saisir votre mot de passe",
+  "signIn": "Se connecter",
+  "orDivider": "ou",
+  "acceptTermsRequired": "Veuillez accepter les conditions d'utilisation",
+  "registerTitle": "Créer un compte",
+  "registerTagline": "Rejoignez la communauté SureSeat",
+  "confirmPasswordLabel": "Confirmer le mot de passe",
+  "passwordsDontMatch": "Les mots de passe ne correspondent pas",
+  "acceptTermsLabel": "J'accepte les conditions d'utilisation et la politique de confidentialité",
+  "historyEmptyTitle": "Aucune réservation",
+  "historyEmptyBody": "Vous n'avez encore effectué aucune réservation. Trouvez un trajet et réservez votre place !",
+  "contactDriver": "Contacter le conducteur",
+  "rideDeleted": "Trajet supprimé avec succès",
+  "deleteRideTitle": "Supprimer le trajet ?",
+  "deleteRideBody": "Cette action est irréversible. Le trajet sera définitivement supprimé.",
+  "delete": "Supprimer",
+  "myRidesTitle": "Mes trajets publiés",
+  "ridesCount": "{count, plural, =0{Aucun trajet} =1{1 trajet} other{{count} trajets}}",
+  "@ridesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "myRidesEmptyTitle": "Aucun trajet publié",
+  "myRidesEmptyBody": "Vous n'avez encore publié aucun trajet. Proposez votre premier covoiturage !",
+  "noSeatsLeft": "Plus de places disponibles pour ce trajet.",
+  "bookingAccepted": "Réservation acceptée !",
+  "bookingRejected": "Réservation refusée.",
+  "requestsEmptyTitle": "Aucune demande",
+  "requestsEmptyBody": "Vous n'avez aucune demande de réservation en attente.",
+  "requestsSubtitle": "Gérez vos demandes de réservation",
+  "newRequest": "Nouvelle demande",
+  "requestFrom": "De {name}",
+  "@requestFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "aPassenger": "Un passager",
+  "writeAction": "Écrire",
+  "requestBody": "Souhaite réserver une place pour votre trajet. Voulez-vous accepter cette demande ?",
+  "decline": "Refuser",
+  "accept": "Accepter",
+  "signOutConfirm": "Êtes-vous sûr de vouloir vous déconnecter ?",
+  "signOutAction": "Déconnecter",
+  "sectionAccount": "Compte",
+  "language": "Langue",
+  "resetFilters": "Réinitialiser",
+  "signInToBook": "Veuillez vous connecter pour réserver.",
+  "cannotBookOwnRide": "Vous ne pouvez pas réserver votre propre trajet.",
+  "noSeatsLeftSorry": "Désolé, il n'y a plus de places disponibles.",
+  "bookingRequestSent": "Demande envoyée pour le trajet de {from} à {to}.",
+  "@bookingRequestSent": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "noRidesFoundTitle": "Aucun trajet trouvé",
+  "noRidesFoundBody": "Essayez de modifier vos critères de recherche ou revenez plus tard.",
+  "clearFilters": "Effacer les filtres",
+  "warningTitle": "Attention",
+  "currencyUnit": "DT",
+  "rideDateLabel": "Date du trajet",
+  "seatsAvailableLabel": "Places disponibles",
+  "seatsAvailable": "{count, plural, =1{1 place disponible} other{{count} places disponibles}}",
+  "@seatsAvailable": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "descriptionHelp": "Ajoutez des précisions (ex : bagages acceptés, climatisation, point de rendez-vous précis).",
+  "back": "Retour",
+  "continueAction": "Continuer",
+  "showPassword": "Afficher le mot de passe",
+  "hidePassword": "Masquer le mot de passe",
+  "designGallery": "Système de design",
+  "@designGallery": {
+    "description": "Debug builds only: opens the design-system gallery from Profile."
+  },
+  "navSearch": "Rechercher",
+  "navPublish": "Publier",
+  "navTrips": "Trajets",
+  "navMessages": "Messages",
+  "navProfile": "Profil",
+  "loginPromise": "Partagez la route, partagez les frais",
+  "languageCurrent": "Langue : {language}",
+  "@languageCurrent": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "noAccountPrompt": "Pas encore de compte ?",
+  "createAccountAction": "Créer un compte",
+  "haveAccountPrompt": "Déjà un compte ?",
+  "tryDemo": "Essayer la démo",
+  "createMyAccount": "Créer mon compte",
+  "registerSectionYou": "Vous",
+  "registerSectionSignIn": "Connexion",
+  "searchGreeting": "Bonjour, {name}",
+  "@searchGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "searchGreetingAlone": "Bonjour",
+  "searchTitle": "Où allez-vous ?",
+  "searchFrom": "De",
+  "searchTo": "À",
+  "searchAnyDate": "Toutes les dates",
+  "searchAction": "Rechercher",
+  "swapCities": "Inverser départ et arrivée",
+  "clearDate": "Effacer la date",
+  "anyCity": "Toutes les villes",
+  "searchCityHint": "Rechercher une ville",
+  "dateLabel": "Date",
+  "pricePerSeat": "par place",
+  "rideSummary": "{time}, de {from} à {to}, {price} par place, {driver}, {seats}",
+  "@rideSummary": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      },
+      "driver": {
+        "type": "String"
+      },
+      "seats": {
+        "type": "String"
+      }
+    }
+  },
+  "contactAction": "Contacter",
+  "rideDetailsTitle": "Détails du trajet",
+  "bookingRequestsTitle": "Demandes de réservation",
+  "memberSince": "Membre depuis {date}",
+  "@memberSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sectionActivity": "Activité",
+  "sectionPreferences": "Préférences",
+  "sectionAbout": "À propos",
+  "statBookings": "{count, plural, =1{Réservation} other{Réservations}}",
+  "versionTitle": "Version",
+  "licences": "Licences",
+  "offerSuccessTrips": "Voir mes trajets",
+  "statRides": "{count, plural, =1{Trajet publié} other{Trajets publiés}}",
+  "@statRides": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@statBookings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tripsTitle": "Mes trajets",
+  "searchPopularRoutes": "Trajets populaires",
+  "searchRecent": "Recherches récentes",
+  "placeGovernorate": "{name} (gouvernorat)",
+  "@placeGovernorate": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "placeGovernorateHint": "Toutes les villes du gouvernorat",
+  "placeMainTowns": "Villes principales",
+  "placeNoMatch": "Aucune ville ne correspond à « {query} ».",
+  "@placeNoMatch": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "filterAc": "Climatisation",
+  "filterLuggage": "Place pour une valise",
+  "filterTimeNeedsDate": "Choisissez une date pour filtrer par heure.",
+  "filterComfort": "Confort",
+  "resultsLoadMoreError": "Impossible de charger la suite.",
+  "detailsMeetingPoint": "Point de rendez-vous",
+  "detailsMeetingUnknown": "À convenir avec le conducteur",
+  "detailsConditions": "Conditions du trajet",
+  "detailsNoConditions": "Le conducteur n'a rien précisé.",
+  "detailsSeats": "{free, plural, one{{free} place libre sur {total}} other{{free} places libres sur {total}}}",
+  "@detailsSeats": {
+    "placeholders": {
+      "free": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "detailsGone": "Ce trajet n'est plus disponible.",
+  "detailsCancelled": "Trajet annulé par le conducteur.",
+  "detailsDeparted": "Ce trajet est déjà parti.",
+  "detailsOwnRide": "C'est votre trajet.",
+  "distanceAbout": "Environ {km} km",
+  "@distanceAbout": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "prefAc": "Climatisation",
+  "prefNoAc": "Sans climatisation",
+  "prefLuggageSmall": "Petits sacs seulement",
+  "prefLuggageMedium": "Valise moyenne",
+  "prefLuggageLarge": "Grande valise",
+  "prefSmoking": "Fumeurs acceptés",
+  "prefNoSmoking": "Non-fumeur",
+  "prefPets": "Animaux acceptés",
+  "prefNoPets": "Pas d'animaux",
+  "prefMaxTwoBack": "Deux au maximum à l'arrière",
+  "bookingSheetTitle": "Réserver des places",
+  "bookingSeats": "Places",
+  "bookingSeatsFewer": "Une place de moins",
+  "bookingSeatsMore": "Une place de plus",
+  "bookingTotal": "Total",
+  "bookingCashReminder": "Partage des frais entre particuliers : vous payez le conducteur en espèces, le jour du trajet. SureSeat ne prend aucune commission.",
+  "bookingDriverDecides": "Le conducteur accepte ou refuse votre demande ; vous serez prévenu dans Mes trajets.",
+  "bookingSend": "Envoyer la demande",
+  "placesAttribution": "Villes : GeoNames (CC BY 4.0)",
+  "resultsMore": "{count}+ résultats",
+  "@resultsMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detailsFull": "{total, plural, one{Complet ({total} place)} other{Complet ({total} places)}}",
+  "@detailsFull": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "filterPickDate": "Choisir une date",
+  "publishStepWhen": "Date et heure",
+  "publishStepSeats": "Places",
+  "publishStepPrice": "Prix par place",
+  "publishStepConditions": "Conditions",
+  "publishStepDescription": "Un mot pour les passagers",
+  "publishStepReview": "Vérifier et publier",
+  "publishStepOf": "Étape {step} sur {total}",
+  "@publishStepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "publishMeetingPoint": "Point de rendez-vous (facultatif)",
+  "publishMeetingHint": "Ex. : station de louage de Bab Saadoun",
+  "publishErrorRoute": "Choisissez la ville de départ et la ville d'arrivée.",
+  "publishErrorSameTown": "Le départ et l'arrivée doivent être différents.",
+  "publishErrorWhen": "Choisissez le jour et l'heure du départ.",
+  "publishErrorPast": "Le départ doit être dans au moins 15 minutes.",
+  "publishOtherDay": "Autre date",
+  "publishPickTime": "Choisir l'heure",
+  "publishSeatsHint": "Combien de places proposez-vous ?",
+  "publishPriceSuggested": "Prix conseillé : {price}",
+  "@publishPriceSuggested": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "publishPriceRange": "Entre {min} et {max} : on partage les frais, on ne gagne pas d'argent.",
+  "@publishPriceRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "publishPriceLower": "Baisser le prix",
+  "publishPriceHigher": "Augmenter le prix",
+  "publishLuggage": "Bagages",
+  "publishDescriptionHint": "Ex. : départ devant la gare, une pause à mi-chemin.",
+  "publishReviewHint": "L'heure, le prix et l'itinéraire ne pourront plus changer après la première réservation acceptée.",
+  "publishEdit": "Modifier",
+  "tripsUpcoming": "À venir",
+  "tripsPast": "Passés",
+  "rideStateCancelled": "Annulé",
+  "rideStateDone": "Trajet effectué",
+  "rideStateDeparted": "En route",
+  "pendingCount": "{count, plural, one{{count} demande en attente} other{{count} demandes en attente}}",
+  "@pendingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "passengersTitle": "Passagers",
+  "passengersEmpty": "Pas encore de demande pour ce trajet.",
+  "cancelRideAction": "Annuler le trajet",
+  "cancelRideTitle": "Annuler ce trajet ?",
+  "cancelRideBody": "Les passagers verront le trajet annulé, avec votre raison. Rien n'est supprimé.",
+  "cancelBookingAction": "Annuler ma réservation",
+  "withdrawRequestAction": "Retirer ma demande",
+  "cancelBookingTitle": "Annuler votre réservation ?",
+  "cancelBookingBody": "Le conducteur verra votre raison. Les places reviennent au trajet.",
+  "cancelReasonRequired": "Choisissez une raison.",
+  "reasonScheduleChange": "Changement de programme",
+  "reasonCarBreakdown": "Voiture en panne",
+  "reasonOtherTransport": "J'ai trouvé un autre moyen",
+  "reasonOther": "Autre raison",
+  "reasonAccountDeleted": "Compte supprimé",
+  "deletedAccount": "Compte supprimé",
+  "chatDriverDeleted": "Le conducteur a supprimé son compte.",
+  "reasonWithDetails": "{reason} — {details}",
+  "@reasonWithDetails": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelReasonOtherRequired": "Dites pourquoi en quelques mots.",
+  "cancelReasonDetails": "Précisez",
+  "cancelReasonDetailsOptional": "Précisions (facultatif)",
+  "cancelKeep": "Garder",
+  "cancelConfirm": "Confirmer l'annulation",
+  "rideCancelledToast": "Trajet annulé.",
+  "bookingCancelledToast": "Réservation annulée.",
+  "cancelledByYou": "Annulé par vous",
+  "cancelledByDriver": "Annulé par le conducteur",
+  "cancelledByPassenger": "Annulé par le passager",
+  "cancelReasonShown": "Raison : {reason}",
+  "@cancelReasonShown": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "rideFullHint": "Trajet complet",
+  "seatsShortHint": "Pas assez de places libres",
+  "timelineRequested": "Demande",
+  "timelineAccepted": "Acceptée",
+  "timelineDone": "Trajet effectué",
+  "phoneLabel": "Téléphone (facultatif)",
+  "phoneHelper": "Visible seulement par le conducteur qui accepte votre demande, ou par les passagers que vous acceptez.",
+  "phoneInvalid": "Entrez un numéro de mobile tunisien (8 chiffres)",
+  "callAction": "Appeler",
+  "whatsAppAction": "WhatsApp",
+  "phoneOpenFailed": "Aucune application de ce téléphone ne peut ouvrir ce lien.",
+  "passwordRule": "Au moins 8 caractères, avec des lettres et des chiffres",
+  "adultLabel": "J'ai 18 ans ou plus",
+  "adultRequired": "SureSeat est réservé aux personnes de 18 ans ou plus",
+  "errorWrongPassword": "Mot de passe incorrect.",
+  "downloadMyData": "Télécharger mes données",
+  "downloadMyDataSubtitle": "Un fichier avec tout ce que SureSeat garde sur vous",
+  "deleteAccountTitle": "Supprimer mon compte",
+  "deleteAccountIntro": "Avant de supprimer votre compte",
+  "deleteAccountWhatGoes": "Votre profil, votre numéro de téléphone, vos demandes de réservation et vos messages sont supprimés.",
+  "deleteAccountRidesCancelled": "Vos trajets à venir sont annulés (vos passagers voient que le compte a été supprimé) et les places que vous avez réservées sont libérées.",
+  "deleteAccountWhatStays": "Les trajets passés que vous avez conduits restent dans l'historique de vos passagers, sans votre nom.",
+  "deleteAccountFinal": "C'est définitif : le compte ne peut pas être récupéré. Vous pouvez d'abord télécharger vos données.",
+  "deleteAccountPasswordLabel": "Votre mot de passe, pour confirmer",
+  "deleteAccountAction": "Supprimer définitivement",
+  "deleteAccountConfirmTitle": "Supprimer votre compte ?",
+  "deleteAccountConfirmBody": "Cette action est définitive.",
+  "deleteAccountReauth": "Pour votre sécurité, saisissez de nouveau votre mot de passe.",
+  "deleteAccountDone": "Votre compte a été supprimé.",
+  "reportAction": "Signaler",
+  "blockAction": "Bloquer",
+  "reportTitle": "Signaler un problème",
+  "reportMessageTitle": "Signaler ce message",
+  "reportIntro": "Votre signalement reste confidentiel. Choisissez la raison :",
+  "reportReasonSpam": "Spam ou publicité",
+  "reportReasonHarassment": "Harcèlement ou insultes",
+  "reportReasonInappropriate": "Contenu inapproprié",
+  "reportReasonDangerousDriving": "Conduite dangereuse",
+  "reportReasonNoShow": "Absent au rendez-vous",
+  "reportReasonFakeProfile": "Faux profil",
+  "reportReasonScam": "Arnaque ou demande d'argent",
+  "reportReasonOther": "Autre",
+  "reportDetailsLabel": "Détails (facultatif)",
+  "reportDetailsHint": "Ce qui s'est passé",
+  "reportSend": "Envoyer le signalement",
+  "reportSent": "Merci. Votre signalement a été envoyé.",
+  "blockConfirmTitle": "Bloquer {name} ?",
+  "@blockConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "blockConfirmBody": "Vous ne pourrez plus réserver l'un chez l'autre ni vous écrire, et vos numéros seront masqués. Cette personne n'en est pas informée. Vous pouvez la débloquer depuis Profil → Paramètres → Utilisateurs bloqués.",
+  "blockDone": "{name} est bloqué(e).",
+  "@blockDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "blockedUsersTitle": "Utilisateurs bloqués",
+  "blockedUsersIntro": "Ces personnes ne peuvent pas réserver vos trajets ni vous écrire, et vous ne voyez plus leurs trajets.",
+  "blockedEmptyTitle": "Personne n'est bloqué",
+  "blockedEmptyBody": "Pour bloquer quelqu'un, utilisez le menu ⋮ sur son trajet ou dans la conversation.",
+  "blockedSince": "Bloqué(e) le {date}",
+  "@blockedSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "unblockAction": "Débloquer",
+  "unblockDone": "Utilisateur débloqué.",
+  "photoTitle": "Photo de profil",
+  "photoChange": "Choisir une autre photo",
+  "photoRemove": "Supprimer la photo",
+  "photoPickFailed": "Impossible d'ouvrir vos photos.",
+  "photoWrongType": "Choisissez une photo JPEG, PNG ou WebP.",
+  "photoTooBig": "Cette photo dépasse 2 Mo.",
+  "photoSaved": "Photo enregistrée.",
+  "photoRemoved": "Photo supprimée.",
+  "bioLabel": "À propos de vous (facultatif)",
+  "bioHint": "Ex : Tunis–Sousse chaque semaine, non-fumeur",
+  "carModelLabel": "Modèle de voiture (facultatif)",
+  "carModelHint": "Ex : Peugeot 208",
+  "carColourLabel": "Couleur (facultatif)",
+  "carColourHint": "Ex : gris",
+  "plateLabel": "Immatriculation (facultatif)",
+  "plateHint": "Ex : 123 TU 4567",
+  "plateHelper": "Visible seulement par les passagers que vous acceptez.",
+  "demoBanner": "Démo : les données reviennent à zéro chaque nuit",
+  "demoUnavailable": "La démo n'est pas disponible pour le moment. Réessayez plus tard.",
+  "demoAccountSubtitle": "Compte de démonstration partagé",
+  "demoProfileNote": "Démo : la photo et le téléphone sont désactivés, et vos modifications disparaissent chaque nuit.",
+  "termsOfUse": "Conditions d'utilisation",
+  "privacyPolicy": "Politique de confidentialité",
+  "readTermsAndPrivacy": "Lire les textes :",
+  "editSectionPublic": "Profil public",
+  "editSectionPublicHint": "Visible par les autres utilisateurs connectés.",
+  "editSectionCar": "Voiture",
+  "editSectionPrivate": "Contact privé",
+  "photoEditLabel": "Modifier la photo",
+  "settingsTitle": "Paramètres",
+  "settingsSubtitle": "Langue, confidentialité, aide",
+  "sectionPrivacySafety": "Confidentialité et sécurité",
+  "sectionHelp": "Aide",
+  "contactSupport": "Contacter le support",
+  "contactSupportSubtitle": "Une question ou un problème ? Écrivez-nous",
+  "supportEmailSubject": "SureSeat : demande d'aide",
+  "supportEmailBody": "Version de l'application : {version}",
+  "supportNoEmailApp": "Aucune application d'e-mail sur ce téléphone. Écrivez à {email}",
+  "copyAction": "Copier",
+  "supportEmailCopied": "Adresse copiée",
+  "developedBy": "Développé par {name}",
+  "@developedBy": {
+    "description": "Settings → About: who made the app; the name stays in Latin letters",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Adam Cherif"
+      }
+    }
+  },
+  "@supportEmailBody": {
+    "description": "First line of the support email, prefilled",
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "1.0.0 (2)"
+      }
+    }
+  },
+  "@supportNoEmailApp": {
+    "description": "When no email app can open the support address",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+# Static analysis for SureSeat: the Flutter recommended set plus stricter
+# rules. CI runs `flutter analyze`, which fails on any issue (infos too).
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-raw-types: true
+  errors:
+    # A missing parameter or return type is a bug waiting to happen.
+    missing_required_param: error
+    missing_return: error
+  exclude:
+    - build/**
+    - lib/l10n/app_localizations*.dart
+
+linter:
+  rules:
+    always_declare_return_types: true
+    avoid_empty_else: true
+    avoid_type_to_string: true
+    avoid_void_async: true
+    cancel_subscriptions: true
+    close_sinks: true
+    directives_ordering: true
+    no_adjacent_strings_in_list: true
+    only_throw_errors: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_final_in_for_each: true
+    prefer_final_locals: true
+    prefer_single_quotes: true
+    test_types_in_equals: true
+    unawaited_futures: true
+    unnecessary_await_in_return: true
+    unnecessary_lambdas: true
+    unnecessary_parenthesis: true
+    use_named_constants: true

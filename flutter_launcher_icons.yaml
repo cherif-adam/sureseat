@@ -1,0 +1,18 @@
+# Launcher icon: the original logo, unchanged (branding/icon_legacy_1024.png,
+# approved again by Adam 2026-11-25); foreground and monochrome made from it
+# by `python tool/logo.py build`. Regenerate with:
+#   dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: "branding/icon_legacy_1024.png"
+  android: "ic_launcher"
+  min_sdk_android: 24
+  # Adaptive icon (Android 8+): the logo's own near-black behind it.
+  adaptive_icon_background: "#020610"
+  adaptive_icon_foreground: "branding/icon_foreground_1024.png"
+  # The foreground already keeps the whole logo inside the 66 dp safe circle.
+  adaptive_icon_foreground_inset: 0
+  # Themed icon (Android 13+): the logo's S in one colour.
+  adaptive_icon_monochrome: "branding/icon_monochrome_1024.png"
+  # iOS is not released yet; its icons are ready (App Store icons have no alpha).
+  ios: true
+  remove_alpha_ios: true

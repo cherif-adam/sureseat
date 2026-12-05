@@ -1,0 +1,4 @@
+arb-dir: lib/l10n
+template-arb-file: app_fr.arb
+# AppLocalizations.of(context) is never null: the delegate is always installed.
+nullable-getter: false

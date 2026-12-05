@@ -1,0 +1,14 @@
+Copyright (c) 2026 Adam Cherif. All rights reserved.
+
+Source shared for portfolio review only.
+
+No permission is granted to copy, modify, distribute, publish or use this
+software, in whole or in part, without the prior written consent of the
+copyright holder.
+
+Third-party material keeps its own licence:
+- Tunisian localities (assets/data/tn_localities.json) are derived from
+  GeoNames (https://www.geonames.org/), licensed under CC BY 4.0.
+- IBM Plex Sans Arabic (assets/fonts/) is licensed under the SIL Open Font
+  License 1.1 (assets/fonts/OFL.txt).
+- Dependencies listed in pubspec.yaml are under their own licences.

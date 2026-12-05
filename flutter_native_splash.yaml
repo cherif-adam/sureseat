@@ -1,0 +1,15 @@
+# Native splash, the app's only splash screen: its navy is the hero
+# header's first stop (#0D2B55), so the launch flows into Login or Search.
+# Regenerate with:
+#   dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#0D2B55"
+  image: branding/splash_logo_512.png
+  android_12:
+    # 1152 px with the whole original logo inside the 768 px circle
+    # Android 12+ shows (tool/logo.py build).
+    image: branding/splash_1152.png
+    color: "#0D2B55"
+    icon_background_color: "#020610"
+  ios: true
+  web: false

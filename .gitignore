@@ -1,0 +1,118 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+# Tools that `firebase crashlytics:symbols:upload` unpacks into the repo
+/.crashlytics/
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Secrets / local config (never commit)
+.env
+.env.*
+!.env.example
+*.env
+**/key.properties
+**/*.keystore
+**/*.jks
+**/*.p12
+**/*.pem
+**/google-services.json
+**/GoogleService-Info.plist
+lib/env.dart
+lib/**/secrets.dart
+**/local.properties
+.flutter-plugins
+
+# App config passed with --dart-define-from-file (only the example is committed)
+/env/*.json
+!/env/example.json
+
+# Database backups and dumps (never commit)
+/backups/
+*.dump
+*.backup
+*.sql.gz
+
+# Maps API key file read by Gradle (never commit)
+**/secrets.properties
+
+# --- Public-release hardening ---
+# IDE and OS files
+.vscode/
+*.code-workspace
+Thumbs.db
+desktop.ini
+
+# Logs, dumps and test failure output
+logs/
+*.log.*
+npm-debug.log*
+/test/**/failures/
+/integration_test/**/failures/
+
+# Build outputs that can end up outside /build
+*.apk
+*.aab
+*.ipa
+/android/app/.cxx/
+/android/.kotlin/
+
+# Signing material and key backups (the upload key lives outside the repo)
+**/*.keystore.*
+**/upload-keystore*
+*.7z
+*.zip
+
+# Firebase / Google config (each developer brings their own)
+**/firebase_options.dart
+.firebaserc
+firebase-debug.log
+pubspec_overrides.yaml
+
+# Local audit / scratch notes, never published
+/docs/PUBLIC_RELEASE_AUDIT.md
+/scratch/
+
+# Full-size screenshots from test/review/store_assets_test.dart (the README
+# uses resized copies with descriptive names)
+/docs/screenshots/??-[0-9].png
