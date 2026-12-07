@@ -206,4 +206,4 @@ Copyright (c) 2026 Adam Cherif. All rights reserved. The source is shared for po
 **Adam Cherif**, Flutter developer, Kairouan, Tunisia
 
 - GitHub: [@cherif-adam](https://github.com/cherif-adam)
-- LinkedIn: [cherif-adem](https://www.linkedin.com/in/cherif-adem-a157702a1/)
+- LinkedIn: [cherif-adem](https://www.linkedin.com/in/adam-cherif-dev/)
