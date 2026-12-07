@@ -10,6 +10,16 @@
 
 ## Screenshots
 
+Captured from the app's built-in demo mode (demo data resets every night).
+
+![Passenger screens: search, results by day, ride details and booking request](docs/screenshots/screens-passenger.jpg)
+
+![Driver screens: ride conditions, review and publish, my rides and booking requests](docs/screenshots/screens-driver.jpg)
+
+![Account and messaging screens: sign in or try the demo, booking timeline, messages and profile](docs/screenshots/screens-account.jpg)
+
+### More screens
+
 All screens run on the built-in demo data (hence the "Demo" banner).
 
 | Search | Ride details | Publish a ride |
