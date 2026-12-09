@@ -1,3 +1,5 @@
+![SureSeat: carpooling app for Tunisia](docs/banner.png)
+
 # SureSeat
 
 **A carpooling app for Tunisia: drivers publish the seats they have free, passengers find a ride between any two towns, book, chat and share the cost.** Built with Flutter and Supabase, in French, English and Arabic (full right-to-left layout).
